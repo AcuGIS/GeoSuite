@@ -30,6 +30,7 @@ The control panel and modules can be uninstalled and all components will continu
 ## Supported Operating Systems <br/>
 		
 <code>Ubuntu 26 LTS</code>
+
 <code>Ubuntu 24 LTS</code>
 
 ## System Requirements: <br />
@@ -51,7 +52,7 @@ Memory: <code>2 GB (Minimum) </code><br />
 
 ![GeoSuite Installer](docs/_static/geosuite-install-screen-4.png)
 
-Installation time on Ubuntu 24 is about 4 minutes without QuartzMap and up to 10 minutes with QuartzMap.  
+Installation time on Ubuntu 26 is about 5 minutes.  
 
 On completetion, below is displayed::
 
