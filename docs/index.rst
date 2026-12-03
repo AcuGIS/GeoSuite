@@ -1,7 +1,7 @@
 AcuGIS GeoSuite
 ==================================================
 
-.. image:: _static/geosuite-docs-main.png
+.. image:: _static/GeoSuite-Webapp.png
 
 .. image:: _static/spacer.png
 
@@ -53,31 +53,7 @@ AcuGIS GeoSuite
     geoserver/styles/index
 
 
-.. toctree::
-    :maxdepth: 2
-    :caption: QGIS
-    
-    qgis/home
-    qgis/pgservice
-    qgis/qgis
-    qgis/plugins
-    
-    
-.. toctree::
-    :maxdepth: 2
-    :caption: QuartzMap
-
-    quartzmap/intro
-    quartzmap/quickstart
-    quartzmap/quick-dynamic
-    quartzmap/geoserver
-    quartzmap/createdb
-    quartzmap/users
-    quartzmap/groups
-    quartzmap/maps
-    quartzmap/pdf
-
-    
+   
 .. toctree::
     :maxdepth: 2
     :caption: Resources
