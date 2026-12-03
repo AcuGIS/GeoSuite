@@ -43,12 +43,7 @@ Memory: <code>2 GB (Minimum) </code><br />
       	wget https://raw.githubusercontent.com/AcuGIS/GeoSuite/master/scripts/geosuite-installer.sh && chmod +x geosuite-installer.sh && ./geosuite-installer.sh
 
 
-2.  Select "GeoSuite Only" or "GeoSuite and QuartzMap" and tab to OK
-
-![GeoSuite Installer](docs/_static/geosuite-install-screen-1.png)
-
-
-3.  The Installer will prompt to check hostname and if you wish to enable SSL
+2.  The Installer will prompt to check hostname and if you wish to enable SSL
 
 ![GeoSuite Installer](docs/_static/geosuite-install-screen-3.png)
 
@@ -65,11 +60,6 @@ On completetion, below is displayed::
 		SSL Provisioning Success.
 
 4. Click the Login link on the homepage to access the control panel.
-
-5. If you elected to enable QuartzMap, go to https://yourdomain.com/quartzmap/admin/setup.php and enter your information
-
-![GeoSuite Installer](docs/_static/quartzmap-geosuite.png)
-
 
 
 ## Documentation
