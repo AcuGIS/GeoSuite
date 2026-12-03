@@ -3,7 +3,7 @@
 [![Documentation Status](https://readthedocs.org/projects/geosuite/badge/?version=latest)](https://geosuite.docs.acugis.com/en/latest/?badge=latest)
 
 
-![GeoHelm Logo](docs/_static/acugis-geosuite-github.png)
+![GeoHelm Logo](docs/_static/GeoSuite-Webapp.png)
 
 
 
@@ -29,6 +29,7 @@ The control panel and modules can be uninstalled and all components will continu
 
 ## Supported Operating Systems <br/>
 		
+<code>Ubuntu 26 LTS</code>
 <code>Ubuntu 24 LTS</code>
 
 ## System Requirements: <br />
@@ -37,7 +38,7 @@ Memory: <code>2 GB (Minimum) </code><br />
 
 ## Installation
 
-1. On a clean Ubuntu 22 or 24 system, run below as root to launch the Installer::
+1. On a clean Ubuntu 26 or 24 system, run below as root to launch the Installer::
 
       	wget https://raw.githubusercontent.com/AcuGIS/GeoSuite/master/scripts/geosuite-installer.sh && chmod +x geosuite-installer.sh && ./geosuite-installer.sh
 
