@@ -58,7 +58,7 @@ function install_postgresql(){
 	echo "deb [signed-by=/etc/apt/keyrings/postgresql.asc] https://apt.postgresql.org/pub/repos/apt/ ${RELEASE}-pgdg main" > /etc/apt/sources.list.d/pgdg.list
 	apt-get -y update
 	apt-get -y install postgresql-${PG_VER} postgresql-client-${PG_VER} postgresql-contrib-${PG_VER} \
-						python3-postgresql postgresql-plperl-${PG_VER} postgresql-plpython3-${PG_VER} \
+						python3-psycopg2 postgresql-plperl-${PG_VER} postgresql-plpython3-${PG_VER} \
 						postgresql-pltcl-${PG_VER} postgresql-${PG_VER}-postgis-3 \
 						odbc-postgresql libpostgresql-jdbc-java
 	if [ ! -f /usr/lib/postgresql/${PG_VER}/bin/postgres ]; then
