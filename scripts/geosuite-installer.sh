@@ -1,5 +1,5 @@
 #!/bin/bash -e
-#For use on clean Ubuntu 22.04 only!!!
+#For use on clean Ubuntu 24.04 or 26.04 (26.04 requires installation testing).
 #Cited, Inc. Wilmington, Delaware
 #Description: GeoSuite Ubuntu installer
 
@@ -52,8 +52,10 @@ function make_cert_key(){
 function install_postgresql(){
 	RELEASE=$(lsb_release -cs)
 
-	echo "deb http://apt.postgresql.org/pub/repos/apt/ ${RELEASE}-pgdg main" > /etc/apt/sources.list.d/pgdg.list
-	wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+	install -d -m 0755 /etc/apt/keyrings
+	wget --quiet -O /etc/apt/keyrings/postgresql.asc https://www.postgresql.org/media/keys/ACCC4CF8.asc
+	chmod 0644 /etc/apt/keyrings/postgresql.asc
+	echo "deb [signed-by=/etc/apt/keyrings/postgresql.asc] https://apt.postgresql.org/pub/repos/apt/ ${RELEASE}-pgdg main" > /etc/apt/sources.list.d/pgdg.list
 	apt-get -y update
 	apt-get -y install postgresql-${PG_VER} postgresql-client-${PG_VER} postgresql-contrib-${PG_VER} \
 						python3-postgresql postgresql-plperl-${PG_VER} postgresql-plpython3-${PG_VER} \
@@ -106,7 +108,7 @@ CMD_EOF
 
 	if [ ! -f /var/lib/postgresql/${PG_VER}/main/server.key -o ! -f /var/lib/postgresql/${PG_VER}/main/server.crt ]; then
 		make_cert_key 'server'
-    chown postgres.postgres server.key server.crt
+    chown postgres:postgres server.key server.crt
 		mv server.key server.crt /var/lib/postgresql/${PG_VER}/main
 	fi
 
@@ -357,9 +359,9 @@ CAT_EOF
 
 function install_java(){
 	if [ "${JAVA_FLAVOR}" == 'OpenJDK' ]; then
-		apt-get -y install default-jdk-headless default-jre-headless
+		apt-get -y install openjdk-21-jdk-headless openjdk-21-jre-headless
 	else
-		apt-get -y install default-jdk-headless default-jre-headless;
+		apt-get -y install openjdk-21-jdk-headless openjdk-21-jre-headless;
 	fi
 }
 
